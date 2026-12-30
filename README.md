@@ -1,4 +1,4 @@
-> **Turnkey Acquisition Notice:** Full IP ownership—including the private native Rust core (`globoo-fortress-rust-core` with Linux/macOS/Windows CI wheels), this MCP server, and the exact-match **`globooai.com`** domain (instant Porkbun push)—is available for immediate buyout (**$9,500 BIN** / open to serious offers via **Escrow.com**). Contact: `globooai@gmail.com`
+> **Turnkey Acquisition Notice:** Full IP ownership—including the private native Rust core (`globoo-fortress-rust-core` with Linux/macOS/Windows CI wheels), this MCP server, and the exact-match **`globooai.com`** domain (instant Porkbun push)—is available for immediate buyout (**$15,000 BIN** / open to serious offers via **Escrow.com**). Contact: `globooai@gmail.com`
 >
 > ### Hi, I'm Owais M. — Founder & Architect @ [GLOBOO AI](https://globooai.com)
 
